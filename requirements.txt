@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+pydantic[email]
+pydantic-settings
+celery[redis]
+redis
+python-multipart
+pymupdf
+pdfplumber
+pytesseract
+openai
+python-dotenv
+alembic
+structlog
+python-slugify
